@@ -15,6 +15,7 @@ students = {
     "Eve": [58, 62, 65]
 }
 
+
 # Your code here
 # Think about:
 # - How do you calculate an average?
